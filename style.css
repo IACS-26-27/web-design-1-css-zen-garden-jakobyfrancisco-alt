@@ -6,10 +6,45 @@
  * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
-* { box-sizing: border-box; }
-body { margin: 0; background: #edf0f2; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
-.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
-h1, h2, h3, h4 { line-height: 1.2; }
-a { color: #174c82; }
-a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
-/* Design the layout and all three sidebar menus yourself. */
+body{
+  background: linear-gradient(
+    180 deg,
+    #160d32 0%,
+    #48205c 40%,
+    #b93678 75%,
+    #ff914d 100%
+  );
+background-attachment: fixed;
+color: #fff0d5;
+font-family: arial, sans-serif;
+}
+.page-wrapper{
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 30px;
+}
+h1 {
+  color: #ff4fa3;
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  text-shadow: 3px 3px 0 #ff914d;
+}
+h2,
+h3,
+h4 {
+  color: #00d9d0;
+  text-transform: uppercase;
+}
+a{
+  color: #ff4fa3
+}
+a:hover {
+  color: #00d9d0
+  text-shadow; 0 10px #00d9d0;
+}
+a:focus-visiable{
+  outline: 3px solid #ff914d;
+}
+@media(max-width: 600px){
+  .page-wrapper
+}
